@@ -24,12 +24,11 @@ sozinha já acerta 94% ("nota ≥ 6 → recomenda"); os modelos com ela aparecem
 
 ## Mineração de textos no meu projeto
 
-Também uso mineração de textos no [World History Map](https://github.com/Samuelvieria/world-history-map), um
-globo 3D em que acontecimentos históricos viram pontos clicáveis. Um pipeline em Python lê livros de história em
-PDF, divide o texto em frases e marca eventos, datas, lugares e pessoas com o GLiNER (reconhecimento de entidades
-nomeadas, sem treino específico). Depois converte datas como "século VI a.C." em intervalos de anos e transforma
-nomes de lugares em coordenadas. Cada evento passa por revisão humana antes de ir para o mapa. A seção 2.7 do
-relatório explica com mais detalhe.
+Eu também uso mineração de textos no [World History Map](https://github.com/Samuelvieria/world-history-map), um
+globo 3D em que cada acontecimento histórico vira um ponto que dá pra clicar. Em vez de digitar os eventos na mão,
+um pipeline em Python lê livros de história em PDF, quebra o texto em frases e usa o GLiNER pra marcar o que é
+evento, data, lugar e pessoa. Aí as datas viram intervalos de anos, os lugares viram coordenadas, e eu reviso
+tudo antes de ir pro mapa. Tem mais detalhe na seção 2.7 do relatório.
 
 ## Conteúdo
 
