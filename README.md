@@ -1,12 +1,12 @@
-# Lista 8: Mineração de textos e Métodos de busca
+# Lista 9: Mineração de textos e Métodos de busca
 
 Inteligência Artificial · PUC Minas · Profª Cristiane Neri Nobre · Samuel Ferreira Alves (800772)
 
 | Material | Abrir |
 |---|---|
-| Parte 1: mineração de textos nas avaliações de companhias aéreas | [notebook](Parte1_Mineracao_Textos_Airlines.ipynb) · [Colab](https://colab.research.google.com/github/Samuelvieria/Lista8-Mineracao-Busca-IA/blob/main/Parte1_Mineracao_Textos_Airlines.ipynb) |
-| Parte 2: métodos de busca (conferência das questões 01 a 16 por código) | [notebook](Parte2_Metodos_de_Busca.ipynb) · [Colab](https://colab.research.google.com/github/Samuelvieria/Lista8-Mineracao-Busca-IA/blob/main/Parte2_Metodos_de_Busca.ipynb) |
-| Relatório (Parte 1 + respostas das questões 01 a 16) | [PDF](Relatorio_Lista8_Mineracao_Busca_Samuel_Ferreira_Alves.pdf) |
+| Parte 1: mineração de textos nas avaliações de companhias aéreas | [notebook](Parte1_Mineracao_Textos_Airlines.ipynb) · [Colab](https://colab.research.google.com/github/Samuelvieria/Lista9-Mineracao-Busca-IA/blob/main/Parte1_Mineracao_Textos_Airlines.ipynb) |
+| Parte 2: métodos de busca (conferência das questões 01 a 16 por código) | [notebook](Parte2_Metodos_de_Busca.ipynb) · [Colab](https://colab.research.google.com/github/Samuelvieria/Lista9-Mineracao-Busca-IA/blob/main/Parte2_Metodos_de_Busca.ipynb) |
+| Relatório (Parte 1 + respostas das questões 01 a 16) | [PDF](Relatorio_Lista9_Mineracao_Busca_Samuel_Ferreira_Alves.pdf) |
 
 Os notebooks estão salvos já executados, com todas as saídas. Para rodá-los de novo no Colab, basta abrir o link
 (a primeira célula da Parte 1 clona este repositório para pegar a base).
