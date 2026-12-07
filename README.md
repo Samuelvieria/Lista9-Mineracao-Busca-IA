@@ -24,11 +24,26 @@ sozinha já acerta 94% ("nota ≥ 6 → recomenda"); os modelos com ela aparecem
 
 ## Mineração de textos no meu projeto
 
-Eu também uso mineração de textos no [World History Map](https://github.com/Samuelvieria/world-history-map), um
-globo 3D em que cada acontecimento histórico vira um ponto que dá pra clicar. Em vez de digitar os eventos na mão,
-um pipeline em Python lê livros de história em PDF, quebra o texto em frases e usa o GLiNER pra marcar o que é
-evento, data, lugar e pessoa. Aí as datas viram intervalos de anos, os lugares viram coordenadas, e eu reviso
-tudo antes de ir pro mapa. Tem mais detalhe na seção 2.7 do relatório.
+Eu também uso mineração de textos no World History Map, um globo 3D em que cada acontecimento histórico vira um
+ponto que dá pra clicar. Em vez de digitar os eventos na mão, um pipeline em Python lê livros de história em PDF:
+
+- **Texto e frases:** o PyMuPDF tira o texto de cada página, e uma regex quebra em frases sem cortar em
+  abreviações como "a.C." e "séc.".
+- **NER zero-shot com o GLiNER** (`urchade/gliner_multi-v2.1`): os rótulos vão em português na hora da
+  inferência, sem treinar nada. O modelo devolve trechos do original com posição, rótulo e score, então não tem
+  como inventar evento. O texto vai em blocos de até 800 caracteres e os rótulos em quatro grupos (evento, ator,
+  lugar e data), porque rótulos demais numa chamada competem entre si: "Constantinopla" cai de 0,84 pra 0,27.
+- **Regras depois do modelo:** regex converte "século VI a.C." no intervalo ISO 8601 `-0599-01-01` a
+  `-0500-12-31`, e os lugares viram coordenadas numa lista local (IBGE + cidades do mundo) ou, se não acharem,
+  no Nominatim (OpenStreetMap).
+- **Revisão humana:** cada evento passa por uma fila de aprovação com o trecho do livro do lado.
+
+Em dois livros inteiros saíram 3.004 candidatos, todos ligados a um trecho real, mas só 2,4% a 3,7% com os
+campos mínimos completos. A diferença pra Parte 1 é que lá o comentário inteiro vira um vetor TF-IDF pra uma
+regressão logística treinada; aqui o modelo já vem pronto e o que importa são pedaços de dentro do texto. Tem
+mais detalhe na seção 2.7 do relatório.
+
+Se quiser, depois dá uma olhada: https://github.com/Samuelvieria/world-history-map
 
 ## Conteúdo
 
