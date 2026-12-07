@@ -1,0 +1,212 @@
+{
+  "perfil": {
+    "n": 8100,
+    "recomenda": 4287,
+    "taxa_viajante": {
+      "Solo Leisure": 59.3,
+      "Business": 50.2,
+      "Couple Leisure": 49.1,
+      "Family Leisure": 46.7
+    },
+    "taxa_classe": {
+      "First Class": 76.9,
+      "Business Class": 66.4,
+      "Premium Economy": 56.6,
+      "Economy Class": 47.0
+    },
+    "taxa_cia": {
+      "All Nippon Airways": 82.9,
+      "EVA Air": 76.5,
+      "Qatar Airways": 72.6,
+      "Japan Airlines": 69.2,
+      "Korean Air": 65.2,
+      "Singapore Airlines": 64.4,
+      "Cathay Pacific Airways": 59.5,
+      "Air France": 40.5,
+      "Emirates": 39.3,
+      "Turkish Airlines": 29.4
+    },
+    "taxa_verificado": {
+      "0": 55.5,
+      "1": 52.1
+    },
+    "medias": {
+      "não recomenda": {
+        "Seat Comfort": 3.131,
+        "Staff Service": 3.234,
+        "Food & Beverages": 3.155,
+        "Inflight Entertainment": 3.475,
+        "Value For Money": 1.752,
+        "Overall Rating": 2.37,
+        "n_palavras": 170.098
+      },
+      "recomenda": {
+        "Seat Comfort": 3.667,
+        "Staff Service": 3.869,
+        "Food & Beverages": 3.588,
+        "Inflight Entertainment": 3.78,
+        "Value For Money": 4.391,
+        "Overall Rating": 8.534,
+        "n_palavras": 129.015
+      },
+      "diferença": {
+        "Seat Comfort": 0.536,
+        "Staff Service": 0.635,
+        "Food & Beverages": 0.432,
+        "Inflight Entertainment": 0.305,
+        "Value For Money": 2.64,
+        "Overall Rating": 6.164,
+        "n_palavras": -41.083
+      }
+    },
+    "regra_nota_global_6": 0.94
+  },
+  "tabela": [
+    {
+      "modelo": "1) Tabular",
+      "C": 1.0,
+      "acurácia CV": 0.9030864197530863,
+      "dp CV": 0.005576947839380422,
+      "acurácia": 0.904320987654321,
+      "precisão": 0.9071925754060325,
+      "revocação": 0.912485414235706,
+      "F1": 0.9098312972658522,
+      "F1 macro": 0.9039623284488367,
+      "AUC": 0.9693641600817262,
+      "erros": 155
+    },
+    {
+      "modelo": "2) Texto",
+      "C": 1.0,
+      "acurácia CV": 0.9037037037037038,
+      "dp CV": 0.005057398027214191,
+      "acurácia": 0.9092592592592592,
+      "precisão": 0.9108796296296297,
+      "revocação": 0.9183197199533255,
+      "F1": 0.9145845438698431,
+      "F1 macro": 0.908905175160728,
+      "AUC": 0.9657343502204496,
+      "erros": 147
+    },
+    {
+      "modelo": "3) Tabular + Texto",
+      "C": 10.0,
+      "acurácia CV": 0.9243827160493827,
+      "dp CV": 0.005856069741052545,
+      "acurácia": 0.9339506172839506,
+      "precisão": 0.9422169811320755,
+      "revocação": 0.9323220536756126,
+      "F1": 0.9372434017595308,
+      "F1 macro": 0.9337682806843257,
+      "AUC": 0.9819664133624717,
+      "erros": 107
+    },
+    {
+      "modelo": "Extra: Tabular com nota global",
+      "C": 10.0,
+      "acurácia CV": 0.9407407407407409,
+      "dp CV": 0.00353256887106779,
+      "acurácia": 0.9407407407407408,
+      "precisão": 0.9388696655132641,
+      "revocação": 0.9498249708284714,
+      "F1": 0.9443155452436195,
+      "F1 macro": 0.9404955034925222,
+      "AUC": 0.9850923166093432,
+      "erros": 96
+    },
+    {
+      "modelo": "Extra: Tabular com nota global + Texto",
+      "C": 0.1,
+      "acurácia CV": 0.9412037037037037,
+      "dp CV": 0.0035661172865096885,
+      "acurácia": 0.9425925925925925,
+      "precisão": 0.9400921658986175,
+      "revocação": 0.9521586931155193,
+      "F1": 0.9460869565217391,
+      "F1 macro": 0.9423504089539388,
+      "AUC": 0.9856856876757747,
+      "erros": 93
+    }
+  ],
+  "ganho_texto": {
+    "acuracia_pp": 2.962962962962956,
+    "f1_pp": 2.741210449367859,
+    "auc_pp": 1.260225328074549,
+    "erros_tabular": 155,
+    "erros_combinado": 107,
+    "reducao_erros": 0.3096774193548387,
+    "corrigidos": 71,
+    "estragados": 23
+  },
+  "top20_recomenda": {
+    "excellent": 5.5713,
+    "good": 4.9473,
+    "great": 4.0165,
+    "friendly": 3.6886,
+    "best": 3.4209,
+    "comfortable": 3.226,
+    "pleasant": 3.2257,
+    "thank": 2.9939,
+    "amazing": 2.8735,
+    "helpful": 2.801,
+    "professional": 2.6258,
+    "attentive": 2.6138,
+    "nice": 2.5799,
+    "delicious": 2.4727,
+    "overall": 2.3966,
+    "efficient": 2.3707,
+    "fantastic": 2.2819,
+    "bit": 2.2524,
+    "qatar": 2.2252,
+    "clean": 2.1945
+  },
+  "top20_nao_recomenda": {
+    "worst": -4.1532,
+    "poor": -3.8765,
+    "terrible": -3.6748,
+    "bad": -3.1322,
+    "told": -2.8362,
+    "rude": -2.6364,
+    "customer": -2.5918,
+    "disappointed": -2.4599,
+    "disappointing": -2.4258,
+    "horrible": -2.3981,
+    "uncomfortable": -2.3475,
+    "paid": -2.1609,
+    "worse": -2.0938,
+    "ticket": -1.9995,
+    "pay": -1.9474,
+    "hours": -1.8994,
+    "asked": -1.7541,
+    "days": -1.7468,
+    "unacceptable": -1.7204,
+    "said": -1.7027
+  },
+  "pesos_tabular": {
+    "Cia: Turkish Airlines": -0.5351,
+    "Classe: Economy Class": -0.4655,
+    "Viajante: Couple Leisure": -0.1966,
+    "Cia: Emirates": -0.1759,
+    "Cia: Japan Airlines": -0.157,
+    "Viajante: Family Leisure": -0.0739,
+    "Cia: EVA Air": -0.0223,
+    "Verified": 0.007,
+    "Inflight Entertainment": 0.0077,
+    "Cia: Air France": 0.0383,
+    "Food & Beverages": 0.0713,
+    "Classe: First Class": 0.076,
+    "Staff Service": 0.1031,
+    "Cia: Korean Air": 0.1376,
+    "Classe: Business Class": 0.1693,
+    "Cia: Cathay Pacific Airways": 0.1729,
+    "Viajante: Business": 0.1754,
+    "Seat Comfort": 0.1878,
+    "Cia: Singapore Airlines": 0.2442,
+    "Cia: All Nippon Airways": 0.248,
+    "Cia: Qatar Airways": 0.2486,
+    "Viajante: Solo Leisure": 0.2946,
+    "Classe: Premium Economy": 0.4197,
+    "Value For Money": 3.2941
+  },
+  "vocabulario": 5442
+}
