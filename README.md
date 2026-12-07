@@ -22,6 +22,15 @@ Os notebooks estão salvos já executados, com todas as saídas. Para rodá-los 
 Somar o texto aos dados tabulares reduziu os erros em 31%. A nota global ficou fora da comparação principal porque
 sozinha já acerta 94% ("nota ≥ 6 → recomenda"); os modelos com ela aparecem no notebook como cenário extra.
 
+## Mineração de textos no meu projeto
+
+Também uso mineração de textos no [World History Map](https://github.com/Samuelvieria/world-history-map), um
+globo 3D em que acontecimentos históricos viram pontos clicáveis. Um pipeline em Python lê livros de história em
+PDF, divide o texto em frases e marca eventos, datas, lugares e pessoas com o GLiNER (reconhecimento de entidades
+nomeadas, sem treino específico). Depois converte datas como "século VI a.C." em intervalos de anos e transforma
+nomes de lugares em coordenadas. Cada evento passa por revisão humana antes de ir para o mapa. A seção 2.7 do
+relatório explica com mais detalhe.
+
 ## Conteúdo
 
 - `dados/airlines_reviews.csv`: base *Airlines Reviews* do Kaggle (8.100 avaliações), sem a coluna `Name`
